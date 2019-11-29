@@ -5,3 +5,4 @@
 
 # Reference:
 1. https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471
+2. https://medium.com/deep-math-machine-learning-ai/different-types-of-machine-learning-and-their-types-34760b9128a2
