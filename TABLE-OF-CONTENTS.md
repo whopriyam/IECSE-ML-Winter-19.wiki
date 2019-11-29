@@ -1,1 +1,0 @@
-### [HOME](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki)
