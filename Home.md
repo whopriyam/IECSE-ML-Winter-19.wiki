@@ -17,6 +17,9 @@ The project is divided into 4 weeks of content. Each week you will be learning n
 
 Every week the table of contents will be updated with links to the new content. Make sure you follow the order in which it's given. We also have a few tasks/ mini-projects planned for you, the code of which you will have to push to this repo once done.
 
+So you will be doing this course called ### Introduction To Machine Learning by Andrew Ng on Coursera, which you
+shall find [here](https://www.coursera.org/learn/machine-learning). Each week you will have to finish a particular section of that course, which will be mentioned in the Assignment Section.
+
 ### 2. I've finished the week before time, Now what?
 
 There's always so much more to do with the topics given in this project. Try to go deeper with the concepts or try practicing the stuff you've learnt by making small projects. Ask your mentors to give you extra work if you can't think of anything. We'll make sure you're occupied.
