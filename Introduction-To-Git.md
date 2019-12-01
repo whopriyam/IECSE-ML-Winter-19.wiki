@@ -6,7 +6,7 @@
  Collaborators from different regions around the world, can work on same projects, with the help of Github, as it helps accessing code by other programmers, really easy!
 
 ## How to install github?
-**Windows**: https://hackernoon.com/install-git-on-windows-9acf2a1944f0
+**Windows**: https://www.toolsqa.com/git/install-git-on-windows/
 
 **Linux**: For Debian and Ubuntu - ```sudo apt-get install git```  
 and check git version using - ```git --version```
