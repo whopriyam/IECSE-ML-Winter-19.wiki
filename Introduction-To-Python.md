@@ -36,7 +36,7 @@ Colab is Google's flavor of Jupyter Notebooks. They provide a seamless experienc
 
 They also have all the python libraries pre-installed, therefore you won't have to be concerned with installing any additional python libraries that we would require.
 
-For a hassle free experience, I recommend using **Google Colab**:
+For a hassle free experience, we recommend using **Google Colab**:
 [https://colab.research.google.com/notebooks/welcome.ipynb#](https://colab.research.google.com/notebooks/welcome.ipynb#)
 (Use Google Chrome preferably)
 The above link provides a short tutorial, introducing you to the interface.
