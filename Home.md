@@ -41,3 +41,5 @@ Don't worry if you don't know what these things are till now. You'll get detaile
 
 YES.
 Don't worry, the amount of python shown to you in the first week is about all the python you need. If we feel that we need to add a bit more, we will and inform you about it. Apart from that it's highly recommended that you look up a bit of python on your own too!
+
+You can start by familiarising yourself with Git. Click [here](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Introduction-To-Git) to know more.
