@@ -4,6 +4,7 @@
 
 * [Intro to Git](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Introduction-To-Git)
 * [Intro to Python](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Introduction-To-Python)
+* [Basic Commands in Python](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Basic-Commands-in-Python)
 * [Matplotlib](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Matplotlib)
 * [Numpy](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Numpy)
 * [Assignment](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Assignment)
