@@ -11,7 +11,7 @@
 **Linux**: For Debian and Ubuntu - ```sudo apt-get install git```  
 and check git version using - ```git --version```
 
-**MacOS**: https://hackernoon.com/install-git-on-mac-a884f0c9d32c
+**MacOS**: https://gist.github.com/derhuerst/1b15ff4652a867391f03#file-mac-md
 
 # Git Cheat Sheet
 ## Create Repositories
