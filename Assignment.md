@@ -476,9 +476,9 @@ print("Sample Tests passed", '\U0001F44D')
 
 
 # Assignment 3
-Plot the data given the dataset, the link to which you shall fine [here](https://github.com/whopriyam/IECSE-ML-Winter-19/blob/master/Sample1.csv). Your plot should look something like [this](https://github.com/whopriyam/IECSE-ML-Winter-19/blob/master/Plot1.png). 
+Plot the data given the dataset, the link to which you shall fine [here](https://github.com/whopriyam/IECSE-ML-Winter-19/blob/master/Sample1.csv). Your plot should look something like [this](https://github.com/whopriyam/IECSE-ML-Winter-19/blob/master/Plot1.png). Push your code and also upload a screenshot of the plot on your branch.
 # Assignment 4
-Week 1 of the course **Machine Learning by Andrew Ng on Coursera**, including all the quizzes. You will find the link to the course [here](https://www.coursera.org/learn/machine-learning).
+**Week 1** of the course **Machine Learning by Andrew Ng on Coursera**, including all the quizzes. You will find the link to the course [here](https://www.coursera.org/learn/machine-learning).
 
 # Disclaimer
 Solutions to assignment questions should be uploaded on the repo on your own branch. **Do not push them to master.**
