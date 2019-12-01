@@ -12,6 +12,7 @@
 and check git version using - ```git --version```
 
 **MacOS**: https://gist.github.com/derhuerst/1b15ff4652a867391f03#file-mac-md
+Make sure you have Xcode installed on your laptop first.
 
 # Git Cheat Sheet
 ## Create Repositories
