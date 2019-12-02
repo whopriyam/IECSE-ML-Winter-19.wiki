@@ -119,6 +119,10 @@ Switches to specified branch and updates the working directory:
 
  ``` $ git checkout [branchname]```
 
+Create new branch and switch simultaneously (Preferred):
+
+``` $ git checkout -b [branchname]```
+
 Combines specified branch's history into the current branch:
 
  ``` $ git merge [branch name]```
