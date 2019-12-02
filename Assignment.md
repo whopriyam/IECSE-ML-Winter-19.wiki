@@ -411,7 +411,7 @@ print(x)
 
 ```python
 """Test for lin_eqn"""
-assert lin_eqn(np.array([[1, 2], [3, 4]]),np.array([8, 18])).tolist() == [2., 3.]
+assert np.any(lin_eqn(np.array([[1, 2], [3, 4]]),np.array([8, 18])) == np.array([2., 3.]))
 
 print("Sample Tests passed", '\U0001F44D')
 
