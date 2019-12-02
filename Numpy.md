@@ -561,7 +561,7 @@ np.cos()
 And many more...
 
 ## Additional resources
-This was just a small glimpse of the functionality of NumPy library. Although, the content that has been shown will be sufficient for proceeding further in ML, I encourage you all to further explore the library to make full use of its powerful functions!
+This was just a small glimpse of the functionality of NumPy library. Although, the content that has been shown will be sufficient for proceeding further in ML, we encourage you all to further explore the library to make full use of its powerful functions!
 Here is the link to the official NumPy documentation:
 [https://docs.scipy.org/doc/numpy/reference/](https://docs.scipy.org/doc/numpy/reference/)
 The above link is a great resource for solving any doubts you have in NumPy. Apart from that you can always approach us for any problems that you might encounter.
