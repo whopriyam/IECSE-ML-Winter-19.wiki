@@ -225,3 +225,4 @@ Temporarily stores all the modified tracked files:
 - https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
 - https://git-scm.com/docs/gittutorial
 - https://medium.com/@abhishekj/an-intro-to-git-and-github-1a0e2c7e3a2f
+- https://youtu.be/w3jLJU7DT5E
