@@ -13,4 +13,4 @@
 
 * [Regression](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Regression)
 * [Overfitting and Underfitting](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Overfitting-and-Underfitting)
-* [Assignment]()
+* [Assignment](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Assignment:-Week-2)
