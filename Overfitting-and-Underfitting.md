@@ -27,6 +27,11 @@ The second graph represents the model being just right, neither suffering from h
 - Use Regularization(You will study mode about this in the coming weeks)
 - Try acquiring more Data.
 
+##Examples
+###### Underfitting
+https://github.com/whopriyam/IECSE-ML-Winter-19/blob/master/Under_f.ipynb
+
+
 ## Reference
 - https://medium.com/greyatom/what-is-underfitting-and-overfitting-in-machine-learning-and-how-to-deal-with-it-6803a989c76
 - https://www.mikulskibartosz.name/how-to-deal-with-underfitting-and-overfitting-in-deep-learning/
