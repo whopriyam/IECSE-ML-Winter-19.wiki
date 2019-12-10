@@ -11,4 +11,4 @@
 
 ### Week 2
 
-* [Regression]
+* [Regression](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Regression)
