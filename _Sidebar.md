@@ -12,4 +12,4 @@
 ### Week 2
 
 * [Regression](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Regression)
-* [Overfitting and Underfitting]L(https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Overfitting-and-Underfitting)
+* [Overfitting and Underfitting](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Overfitting-and-Underfitting)
