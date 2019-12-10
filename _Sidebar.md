@@ -8,3 +8,7 @@
 * [Matplotlib](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Matplotlib)
 * [Numpy](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Numpy)
 * [Assignment](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Assignment)
+
+### Week 2
+
+* [Regression]
