@@ -16,3 +16,5 @@
 * [Assignment](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Assignment:-Week-2)
 
 ### Week 3
+
+*[Logistic Regression Theory](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Theory)
