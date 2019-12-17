@@ -18,3 +18,4 @@
 ### Week 3
 
 * [Logistic Regression Theory](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Theory)
+* [Logistic Regression Model](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Model)
