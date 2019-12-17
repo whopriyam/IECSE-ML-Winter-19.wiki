@@ -19,4 +19,4 @@
 
 * [Logistic Regression Theory](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Theory)
 * [Logistic Regression Model](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Model)
-* [Model Python Notebook](https://github.com/whopriyam/IECSE-ML-Winter-19/tree/master/Logistic%20Regression%20Model)
+* [Model Python Notebook](https://github.com/whopriyam/IECSE-ML-Winter-19/blob/master/Logistic%20Regression%20Model/Logistic%20Regression%20Model.ipynb)
