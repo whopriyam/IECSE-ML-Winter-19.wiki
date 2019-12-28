@@ -167,8 +167,6 @@ As a rule of thumb, you can begin with using ReLU function and then move over to
 https://towardsdatascience.com/activation-functions-and-its-types-which-is-better-a9a5310cc8f
 https://missinglink.ai/guides/neural-network-concepts/7-types-neural-network-activation-functions-right/
 
-## Neural nets
+## Something to start you off with Neural Networks
 
-https://www.youtube.com/watch?v=aircAruvnKk
-
-https://www.youtube.com/watch?v=IHZwWFHWa-w
+https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
