@@ -26,5 +26,5 @@
 
 * [K Nearest Neighbours](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/K-Nearest-Neighbours)
 * [Support Vector Machines](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Support-Vector-Machines)
-* [Activation Functions](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Activation-Functions)
 * [Decision Trees](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Decision-Trees)
+* [Activation Functions](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Activation-Functions)
