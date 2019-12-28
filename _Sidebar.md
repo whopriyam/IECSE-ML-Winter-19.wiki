@@ -21,3 +21,9 @@
 * [Logistic Regression Model](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Model)
 * [Model Python Notebook](https://github.com/whopriyam/IECSE-ML-Winter-19/blob/master/Logistic%20Regression%20Model/Logistic%20Regression%20Model.ipynb)
 * [Assignment](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Assignment)
+
+### Week 4
+
+* [K Nearest Neighbours](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/K-Nearest-Neighbours)
+* [Support Vector Machines](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Support-Vector-Machines)
+* [Activation Functions](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Activation-Functions)
