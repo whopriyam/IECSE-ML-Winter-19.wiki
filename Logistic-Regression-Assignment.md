@@ -8,6 +8,6 @@ In this assignment, we ask you to build a predictive model that answers the ques
 
 Here is the link to datasets
 
-[Titanic Data Sets](https://github.com/whopriyam/IECSE-ML-Winter-19/tree/master/Logistic%20Regression%20Assignment)
+[Titanic Data Sets](https://github.com/whopriyam/IECSE-ML-Winter-19/tree/master/Week%203/Logistic%20Regression%20Assignment)
 
 **NOTE:** To have a good grip on Logistic Regression we recommend that you complete Week 3 of the Andrew Ng Course and Week 2 of Introduction to Neural Networks by deeplearing.ai is possible.
