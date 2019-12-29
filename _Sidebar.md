@@ -20,7 +20,7 @@
 * [Logistic Regression Theory](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Theory)
 * [Logistic Regression Model](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Model)
 * [Model Python Notebook](https://github.com/whopriyam/IECSE-ML-Winter-19/tree/master/Week%203/Logistic%20Regression%20Model)
-* [Assignment](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Logistic-Regression-Assignment)
+* [Assignment](https://github.com/whopriyam/IECSE-ML-Winter-19/tree/master/Week%203/Logistic%20Regression%20Assignment)
 
 ### Week 4
 
