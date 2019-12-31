@@ -1,5 +1,8 @@
 ### Hearty Congratulations!
 You guys should pat yourselves on the back for having the patience and the perseverance to complete the initial 4 weeks of the ML winter project! If you have followed along with us properly, and have put in a good amount of hard-work, you should now have a thorough understanding of the supervised learning algorithms that have been taught by us. As part of this weeks assignment we want to improve your intuition of when and where to use these algorithms.
+
+### DEADLINE : 5th January, 2020.
+
 But before you get started with this week's assignment, we want you to learn about a few important aspects that will help you build better machine learning models!
 
 ## Pandas Library
