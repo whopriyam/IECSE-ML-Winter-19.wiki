@@ -28,3 +28,4 @@
 * [Support Vector Machines](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Support-Vector-Machines)
 * [Decision Trees](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Decision-Trees)
 * [Activation Functions(Bonus)](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Activation-Functions)
+* [Assignment](https://github.com/whopriyam/IECSE-ML-Winter-19/wiki/Assignment---Week-4)
