@@ -2,7 +2,7 @@
 
 Now that we are done with the theory for Logistic Regression. We'll be implementing a model using only numpy and no other external Machine Learning libraries in Python.
 
-We'll develop a Logistic Regression model with a *Neural Network Mindset*. Now there is no need to dive into the intricacies of a Neural Network. But to give you some intuition a plain neural network consists a node (aka neuron which performs the computation), inputs to the node along with weights, the node then generates the output.
+We'll develop a Logistic Regression model with a *Neural Network Mindset*. Now there is no need to dive into the intricacies of a Neural Network. But to give you some intuition, a plain neural network consists a node (aka neuron which performs the computation), inputs to the node along with weights, the node then generates the output.
 
  ![Single Node NN](https://pathmind.com/images/wiki/perceptron_node.png)
 
@@ -18,7 +18,7 @@ Notice that finding the net input activation function is similar to getting a li
 
 <h3>Selecting an activation function</h3>
 
-For our model we'll be using the sigmoid activation function also referred to as the sigmoid activation function. Interesting fact about the sigmoid activation function is that it's range always lies between (0,1).
+For our model we'll be using the sigmoid activation function also referred to as the sigmoid function. Interesting fact about the sigmoid activation function is that it's range always lies between (0,1).
 
 ![Sigmoid Dig](https://miro.medium.com/max/640/1*OUOB_YF41M-O4GgZH_F2rw.png)
 
